@@ -1,5 +1,7 @@
 # 乔木 RSS · qiaomu-rss-dsh
 
+> v0.9.9 支持 DeepSeek Harness 0.3.0-rc.3。[验证范围与恢复](docs/DSH-0.3.0-RC3.md)。
+
 **中文** · [English](#english)
 
 **让订阅变成真正读进去的内容。** 在 Harness 里发现值得关注的作者，读原文或中文版本，再带着当前文章向 AI 追问。
