@@ -1,6 +1,6 @@
 # 乔木 RSS · qiaomu-rss-dsh
 
-> v0.9.10 支持 DeepSeek Harness 0.3.0-rc.4。[验证范围与恢复](docs/DSH-0.3.0-RC4.md)。
+> v0.9.11 支持 DeepSeek Harness 0.3.0-rc.5。[验证范围与恢复](docs/DSH-0.3.0-RC5.md)。
 
 **中文** · [English](#english)
 
