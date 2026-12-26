@@ -78,7 +78,7 @@ export async function apply(ctx) {
 
   // Mounting publishes the namespace; it does not grant this context access.
   // Wait in a child fiber so the provider can mount before its consumer starts.
-  ctx.inject(['remote.rss'], (child) => registerReader(child));
+  ctx.inject(['remote:rss'], (child) => registerReader(child));
 }
 
 const SHARED_READS = new Set([
